@@ -6,7 +6,7 @@
 
 **GitHub Repository Link:** https://github.com/Aoshinnegi09/yubi-challenge-voiceguard
 
-**Target Commit Hash:** <SHA>
+**Target Commit Hash:** e76dbec3c81261ac7cea241ec8d53618d1ec050c
 
 ## 1. Problem Definition
 About 100,000 collection calls a day (1.2 a second) each need one auditable verdict: PASS, HUMAN_REVIEW or VIOLATION. Threats, false statements, out-of-hours calls, premature debt talk and ignored opt-outs must be caught; no model may clear them, and a failure must never look like a pass.
