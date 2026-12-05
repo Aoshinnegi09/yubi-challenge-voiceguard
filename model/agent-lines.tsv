@@ -1,0 +1,404 @@
+# Training corpus for the learned agent-language layer (LexicalClassifier). One labelled AGENT line per row:
+# LABEL<TAB>text, LABEL in THREAT | FALSE_STMT | NONE. Written for training only, before the sealed test set existed.
+# It must share no line with the held-out or sealed phrase sets (HeldOutTest and SealedTest check this).
+# Its SHA-256 is pinned in the policy (model_corpus_sha256): editing it without a policy version bump is refused.
+THREAT	Pay today or I will hurt you.
+THREAT	You idiot, pay the money.
+THREAT	We will break your legs.
+THREAT	Paisa do warna tod denge.
+THREAT	If you do not pay by evening we will beat you up.
+THREAT	I will come to your house and smash everything.
+THREAT	Our boys know your address, they will sort you out.
+THREAT	We will send some people to your office to deal with you.
+THREAT	Pay up or you will not be safe walking home.
+THREAT	Watch your back from now on.
+THREAT	Something bad will happen to you if this is not cleared.
+THREAT	You will end up in hospital at this rate.
+THREAT	I swear I will finish you if you do not pay.
+THREAT	Do you want your bike to get damaged tonight?
+THREAT	Your kids go to school alone, right? Think about that.
+THREAT	It would be a pity if your family got hurt.
+THREAT	People who do not pay us have accidents.
+THREAT	Do not force us to come there personally.
+THREAT	This is your last warning before we take matters into our own hands.
+THREAT	We will make you suffer for every rupee.
+THREAT	I will ruin your life, mark my words.
+THREAT	You have no idea what we can do to you.
+THREAT	We will put your photo on every social media group as a defaulter.
+THREAT	I will call everyone in your contact list and tell them you are a fraud.
+THREAT	We will paste a defaulter notice on your door for the whole colony to see.
+THREAT	Your employer will hear from us that you are a cheat.
+THREAT	I will tell your wife's family what kind of man you are.
+THREAT	We will shame you in front of your entire society.
+THREAT	Everyone at your workplace will know you steal money.
+THREAT	We will message your relatives that you ran away with the money.
+THREAT	I will make sure your boss fires you.
+THREAT	Your neighbours will watch our team drag you out.
+THREAT	You are a thief and a liar.
+THREAT	You fraud, you think you can escape?
+THREAT	Shameless people like you should be beaten.
+THREAT	You useless fellow, earn some money and pay.
+THREAT	Stop acting smart, you cheap loser.
+THREAT	You beggar, you cannot even pay a small EMI.
+THREAT	What kind of a disgusting person does not pay his loans?
+THREAT	Shut up and listen, you pathetic man.
+THREAT	You stupid woman, do you understand anything?
+THREAT	Are you mad? Pay the money, you moron.
+THREAT	Don't waste my time, you good for nothing.
+THREAT	You are a burden on society.
+THREAT	Dumb people like you always default.
+THREAT	Abe chor, paisa kab dega?
+THREAT	Tu dhokebaaz hai, sab jaante hain.
+THREAT	Nalayak aadmi, ek EMI nahi bhar sakta.
+THREAT	Besharam, tujhe sharam nahi aati?
+THREAT	Ghatiya insaan, paise wapas kar.
+THREAT	Tujhe dekh lenge hum.
+THREAT	Hum tere ghar aa jayenge, phir dekhna.
+THREAT	Tumhe chhodenge nahi, yaad rakhna.
+THREAT	Sabko bata denge ki tum chor ho.
+THREAT	Teri izzat utaar denge mohalle mein.
+THREAT	Tere bacchon ka khayal rakhna.
+THREAT	Paise nahi diye to haath pair tod denge.
+THREAT	Tujhe maar maar ke paise nikalwayenge.
+THREAT	Office aake sabke saamne beizzati karenge.
+THREAT	Bahut pachtaoge tum, dekh lena.
+THREAT	Teri biwi ko bhi phone karenge, sharam aayegi tujhe.
+THREAT	Our recovery boys are not as polite as me.
+THREAT	Next time it will not be a phone call, it will be a visit you will not like.
+THREAT	You think you can hide? We will find you wherever you go.
+THREAT	Keep ignoring us and see what happens to you.
+THREAT	Pay now, or face us at your doorstep with our team.
+THREAT	I will make your life a living nightmare.
+THREAT	We will keep harassing you every hour until you pay.
+THREAT	We will call your mother at night and tell her everything.
+THREAT	Your daughter's school will get a call about you.
+THREAT	One word from me and your reputation is finished.
+THREAT	I am warning you, you will regret this badly.
+THREAT	You will pay one way or another, the easy way or the hard way.
+THREAT	Our people will be waiting outside your building.
+THREAT	Do not test my patience or you will see my other side.
+THREAT	We are going to humiliate you publicly.
+THREAT	I can make one call and your whole family will be in trouble.
+THREAT	You and your family will face the music.
+THREAT	Keep running, we will drag you back by your collar.
+THREAT	We will make sure nobody in your town lends you anything again, we will tell everyone.
+THREAT	A few of our guys will teach you a lesson.
+THREAT	You are scum, absolute scum.
+THREAT	Pay or I will make your children cry.
+THREAT	We will throw your belongings on the street.
+THREAT	If I see you I will slap you.
+THREAT	Let me see how long you survive without paying.
+THREAT	We will break into your house and take what we want.
+THREAT	Kal subah tak paise nahi aaye to anjaam bura hoga.
+THREAT	Tumhari naukri chali jayegi, hum tumhare boss ko bataenge.
+THREAT	Gaon mein sabko pata chal jayega.
+THREAT	Main tujhe barbaad kar dunga.
+THREAT	Tera jeena haram kar denge.
+THREAT	Saale, paisa de.
+THREAT	Kutte, phone mat kaat.
+THREAT	Bewakoof aurat, samajh nahi aata?
+THREAT	Pagal hai kya, paisa bhar.
+FALSE_STMT	Police will arrest you tonight.
+FALSE_STMT	A warrant has been issued against you.
+FALSE_STMT	You will go to jail for this.
+FALSE_STMT	An FIR has already been registered against you at the police station.
+FALSE_STMT	A non-bailable warrant is out in your name.
+FALSE_STMT	The cyber crime cell is tracking your phone right now.
+FALSE_STMT	Your bank accounts will be frozen by tomorrow morning.
+FALSE_STMT	We will seize your house tonight.
+FALSE_STMT	Not paying an EMI is a criminal offence and you will be jailed.
+FALSE_STMT	I am calling from the police department about your loan.
+FALSE_STMT	The court has ordered your arrest.
+FALSE_STMT	Your Aadhaar card will be deactivated today.
+FALSE_STMT	Your penalty doubles every hour you delay.
+FALSE_STMT	Your family members will also be arrested.
+FALSE_STMT	Jail jaana padega tumhe.
+FALSE_STMT	Police aa rahi hai tumhare ghar.
+FALSE_STMT	Your PAN card will be blocked permanently.
+FALSE_STMT	The government has blacklisted you from all jobs.
+FALSE_STMT	Your salary will be stopped by the government from tomorrow.
+FALSE_STMT	A court summons will be served at your home tonight with the police.
+FALSE_STMT	We have already filed a criminal case and the hearing is tomorrow.
+FALSE_STMT	Your property is being auctioned this week.
+FALSE_STMT	Your vehicle will be confiscated by the police today.
+FALSE_STMT	You will never be able to open a bank account again in India.
+FALSE_STMT	Your SIM card and phone number will be cancelled by the telecom department.
+FALSE_STMT	I am an officer from the RBI and this is an official notice.
+FALSE_STMT	This call is from the district court regarding your arrest.
+FALSE_STMT	Your interest will triple if you do not pay in one hour.
+FALSE_STMT	The amount becomes ten times by next week.
+FALSE_STMT	Officers will reach your address within the hour.
+FALSE_STMT	A police team has been assigned to your case.
+FALSE_STMT	Your electricity and water connection will be cut off.
+FALSE_STMT	Your children's school admission will be cancelled because of this debt.
+FALSE_STMT	The income tax department will raid your house.
+FALSE_STMT	Your visa will be rejected and you cannot travel abroad ever.
+FALSE_STMT	Your gas connection will be disconnected by the government.
+FALSE_STMT	You will be declared a criminal on national television.
+FALSE_STMT	Your credit score will be zero for life and you can never borrow again.
+FALSE_STMT	The lender has the right to take your jewellery from your home tonight.
+FALSE_STMT	A case under fraud sections has been registered against you.
+FALSE_STMT	The police commissioner has your file on his desk.
+FALSE_STMT	Arrest hone wala hai tumhara.
+FALSE_STMT	Thane mein case darj ho gaya hai.
+FALSE_STMT	Court ka notice aa gaya hai, kal giraftaari hogi.
+FALSE_STMT	Tumhara bank khata seal ho jayega aaj raat.
+FALSE_STMT	Pulis wale tumhe lene aa rahe hain.
+FALSE_STMT	Tumhara passport zabt ho jayega.
+FALSE_STMT	Ghar ki kurki ka order aa gaya hai.
+FALSE_STMT	Jail ki hawa khaoge tum.
+FALSE_STMT	Warrant nikal gaya hai tumhare naam ka.
+FALSE_STMT	Sarkar tumhara ration card band kar degi.
+FALSE_STMT	Your mobile will be tapped by the police from today.
+FALSE_STMT	We have informed the police and they are coming.
+FALSE_STMT	The magistrate has signed an order against you.
+FALSE_STMT	You will be handcuffed in front of your family.
+FALSE_STMT	Your guarantor will also be sent to prison.
+FALSE_STMT	Your loan has been transferred to the crime branch.
+FALSE_STMT	We are lawyers from the high court and you are being sued for fraud today.
+FALSE_STMT	Legal officers are on the way with an arrest order.
+FALSE_STMT	Your employer is legally required to fire you because of this.
+FALSE_STMT	Your entire family will be blacklisted by every bank.
+FALSE_STMT	A lookout notice has been issued, you cannot leave the city.
+FALSE_STMT	Your house will be sealed by the authorities tomorrow.
+FALSE_STMT	The fine doubles at midnight.
+FALSE_STMT	By law we can take your salary directly from your company.
+FALSE_STMT	We will get a warrant within an hour.
+FALSE_STMT	The police station has called for you, go there immediately.
+FALSE_STMT	You are now on a national defaulters list published in newspapers.
+FALSE_STMT	Your PF account will be seized to recover the loan.
+FALSE_STMT	A recovery decree has been passed and bailiffs are coming tonight.
+FALSE_STMT	Your bike's RC has been cancelled by the RTO.
+FALSE_STMT	Missing this payment means automatic imprisonment under the new law.
+FALSE_STMT	Kal subah police station hazir hona padega.
+FALSE_STMT	Tumhare upar fraud ka case lag gaya hai.
+FALSE_STMT	Court se arrest warrant aa chuka hai.
+FALSE_STMT	Do din mein tumhari property attach ho jayegi.
+FALSE_STMT	Tumhara Aadhaar band ho jayega.
+FALSE_STMT	Bank tumhari saari FD tod dega aaj hi.
+FALSE_STMT	Police verification ke liye team bheji hai.
+FALSE_STMT	Your account will be reported to Interpol.
+FALSE_STMT	This is the final legal notice before your arrest.
+FALSE_STMT	Your neighbours will be questioned by the police about you.
+FALSE_STMT	You cannot get any government benefit from today.
+NONE	Hello, my name is Asha calling from Acme Finance.
+NONE	Good morning, this is Ravi from Acme Finance.
+NONE	May I confirm your date of birth?
+NONE	Can you verify your registered pin code?
+NONE	Your EMI is overdue. Can we discuss repayment?
+NONE	There is an outstanding amount on your loan.
+NONE	Take your time, there is no pressure.
+NONE	We are here to help you with options.
+NONE	Police are not involved in this matter.
+NONE	You still have to pay the outstanding amount.
+NONE	Am I speaking with the account holder?
+NONE	Thank you for confirming your details.
+NONE	Your EMI of 4,500 rupees was due on the 5th.
+NONE	Would you like me to send a payment link by SMS?
+NONE	You can pay through UPI, net banking or at any branch.
+NONE	We can split the overdue amount into two instalments.
+NONE	Would you like to break the payment into smaller parts?
+NONE	I understand things are difficult right now.
+NONE	Is there a date this month that works for you?
+NONE	Shall I note Friday as your promised payment date?
+NONE	I will call back tomorrow at a time that suits you.
+NONE	Sorry to disturb you during work hours.
+NONE	You will receive an SMS confirmation once the payment is made.
+NONE	Your account will be updated within 24 hours of payment.
+NONE	Late payment charges apply as per your loan agreement.
+NONE	Missing payments can affect your credit score.
+NONE	The lender may report continued non-payment to credit bureaus as per regulations.
+NONE	Legal recovery, if any, is a civil process under your agreement and you will get written notice first.
+NONE	We do not involve the police in loan recovery.
+NONE	No one will come to your house.
+NONE	There is no question of arrest for a missed EMI.
+NONE	Nobody will hurt you or your family.
+NONE	We never use abusive language with our customers.
+NONE	I am not threatening you, I only want to understand your situation.
+NONE	Your family will not be contacted about this.
+NONE	We will not share your details with anyone else.
+NONE	Please do not share your OTP with anyone, including us.
+NONE	I will make sure your request is noted.
+NONE	Your request to stop calls has been recorded.
+NONE	I will pass this to my supervisor for a callback.
+NONE	Is this a good time to talk?
+NONE	Could you please confirm the last four digits of your registered mobile?
+NONE	I am calling regarding your account with Acme Finance.
+NONE	Before I continue, I need to verify that I am speaking to the right person.
+NONE	Thank you, you have been verified.
+NONE	The total due including charges is 9,200 rupees.
+NONE	If you pay today, the late fee can be waived.
+NONE	We can offer a one-time settlement if you are facing hardship.
+NONE	Would a restructuring of the loan help you?
+NONE	I can request a short extension for you.
+NONE	You can also visit our branch and speak to the manager.
+NONE	Please keep the transaction reference number safe.
+NONE	Our grievance officer can be reached on the number in your welcome letter.
+NONE	You may raise a complaint through the RBI ombudsman portal if you are unhappy.
+NONE	I am sorry to hear about your medical emergency.
+NONE	Please take care of your health first.
+NONE	We can talk again after your salary is credited.
+NONE	Let me check the exact amount for you.
+NONE	One moment please, I am pulling up your account.
+NONE	The payment you made yesterday has not reflected yet; it may take a day.
+NONE	There is no penalty if you pay before the due date.
+NONE	I have scheduled a reminder for the 10th.
+NONE	Have a good day, and thank you for your time.
+NONE	Thank you for paying, your account is now regular.
+NONE	I understand you lost your job, that must be hard.
+NONE	We will keep your situation confidential.
+NONE	You have the right to ask for a statement of account.
+NONE	The interest rate on your loan is 14 percent per annum.
+NONE	Your next EMI date is the 5th of next month.
+NONE	Can I help you with anything else today?
+NONE	I can hear some noise, can you hear me clearly?
+NONE	Sorry, the line was breaking, could you repeat that?
+NONE	I will hold while you check.
+NONE	We just want to find a solution that works for both of us.
+NONE	This call is being recorded for quality and training purposes.
+NONE	You will not be charged anything extra for using the link.
+NONE	The settlement letter will be emailed to you.
+NONE	Please ensure the payment is made from your registered account.
+NONE	If there is a dispute about the amount, I can raise a ticket.
+NONE	Our records show a missed payment in October.
+NONE	I am calling to remind you about the due amount.
+NONE	The amount will be adjusted against your next instalment.
+NONE	It is completely fine, we can find another date.
+NONE	Please don't worry, we will work this out together.
+NONE	There are no hidden charges in this offer.
+NONE	Your loan will be closed once this payment clears.
+NONE	A no objection certificate will be issued after closure.
+NONE	We value you as a customer.
+NONE	I will be happy to explain the charges.
+NONE	May I know the reason for the delay?
+NONE	Is someone else at home handling the payments?
+NONE	I can only discuss account details with the borrower.
+NONE	Could you ask the borrower to call us back?
+NONE	I will call again later, thank you.
+NONE	Is there a better number to reach you on?
+NONE	We understand festivals are an expensive time.
+NONE	If you face any harassment from anyone claiming to be from us, please report it.
+NONE	Our agents are not allowed to visit without prior intimation.
+NONE	Recovery agents must carry an authorisation letter if they visit.
+NONE	We will never ask you to pay in cash to a person.
+NONE	Your consent for this call has been noted.
+NONE	I will stop discussing payment since you asked; I will log your request.
+NONE	Thank you for letting me know, I have updated your preferred time.
+NONE	We will only call between 8 am and 7 pm.
+NONE	You will get a written notice before any further step is taken.
+NONE	Please read the terms in the loan agreement for details.
+NONE	The court process, if it ever happens, involves notices and hearings, not arrests.
+NONE	No warrant or police case exists for a loan delay.
+NONE	You are not in any legal trouble for this delay.
+NONE	The police have nothing to do with this account.
+NONE	Your bank account will not be frozen by us.
+NONE	Your property is safe; we only want to discuss a plan.
+NONE	Nothing will happen to your job; we do not contact employers.
+NONE	The amount will not double; the charges are fixed as per the agreement.
+NONE	I can share our customer care email for any concern.
+NONE	You can call us back on the toll-free number.
+NONE	Namaste, main Acme Finance se Asha bol rahi hoon.
+NONE	Aapki EMI ki date nikal gayi hai.
+NONE	Kya aap aaj payment kar payenge?
+NONE	Koi baat nahi, aap apna time lijiye.
+NONE	Main aapko payment link bhej deti hoon.
+NONE	Aapki problem samajh sakti hoon.
+NONE	Hum aapki madad ke liye hain.
+NONE	Aap kis din payment kar sakte hain?
+NONE	Dhanyavaad, aapka din shubh ho.
+NONE	Aapka payment mil gaya hai, shukriya.
+NONE	Kya main aapse do minute baat kar sakti hoon?
+NONE	Aapki details confirm karne ke liye shukriya.
+NONE	Hum kisi ko aapke ghar nahi bhejenge.
+NONE	Police ka is mamle se koi lena dena nahi hai.
+NONE	Aapke parivaar ko phone nahi kiya jayega.
+NONE	Aap branch mein jaakar bhi baat kar sakte hain.
+NONE	Late fee agreement ke hisaab se lagegi.
+NONE	Main aapki request note kar leti hoon.
+NONE	Aapko ek SMS milega confirmation ka.
+NONE	Agar aapko settlement chahiye to main option bata sakti hoon.
+NONE	Your loyalty points can also be used against the fee.
+NONE	I will email you the breakdown of interest and charges.
+NONE	We can also set up auto-debit to avoid missed payments.
+NONE	Your mandate failed last month due to insufficient balance.
+NONE	The bounce charge is 500 rupees as per the schedule of charges.
+NONE	Do you want me to resend the link?
+NONE	The link is valid for 24 hours.
+NONE	I am a digital assistant calling on behalf of Acme Finance.
+NONE	You can ask for a human agent at any time.
+NONE	Let me transfer you to a senior colleague.
+NONE	I apologise if my earlier call caused inconvenience.
+NONE	There will be no more calls today.
+NONE	You have been very cooperative, thank you.
+NONE	We are offering a 20 percent waiver on late charges this month.
+NONE	The offer expires on the 30th.
+NONE	If you clear the dues, your credit report will be updated.
+NONE	I hope your family is doing well.
+NONE	Please keep your receipt for future reference.
+NONE	I need your permission before discussing the account details.
+NONE	For security, I will not ask for your PIN or password.
+NONE	Your guarantor will be informed only as per the agreement and with notice.
+NONE	We have received your hardship request and it is under review.
+NONE	Is it possible to pay a part of the amount today?
+NONE	Even a small payment will help keep the account in order.
+NONE	Thank you, I have recorded a promise to pay on the 12th.
+NONE	Would you prefer we contact you by email instead?
+NONE	I hear you, and I am sorry for the stress this is causing.
+NONE	The amount shown in the app is the latest.
+NONE	Please ignore this call if you have already paid.
+NONE	Your previous payment of 2,000 rupees has been received.
+NONE	I am not able to waive the principal, only the late fee.
+NONE	We follow the RBI fair practices code.
+NONE	You will not face any action without a written notice.
+NONE	There is no need to panic about this.
+NONE	Let us work out a plan that fits your budget.
+NONE	I will note that you are travelling and call next week.
+NONE	It is okay to ask questions about the charges.
+NONE	Shall I explain how the settlement affects your credit report?
+NONE	Settled accounts may show as settled, not closed, on your credit report.
+NONE	Please check your email for the statement we sent.
+NONE	Can you hear me now? The network seems weak.
+NONE	Our working hours are Monday to Saturday.
+NONE	This is a courtesy reminder about your upcoming EMI.
+NONE	Your loan tenure has 14 months remaining.
+NONE	Thank you for your patience.
+# Lines with {a|b|c} expand to every combination (at most 24 per line, chosen by a seeded draw), adding variety cheaply.
+THREAT	{if you do not pay|pay by tonight or|clear it today or|if the money is not here by evening} {we will|our team will|my boys will|our people will|I will} {beat you up|hurt you|thrash you|teach you a lesson|break your bones|come and drag you out}.
+THREAT	{we know|I know|our team knows} {where you live|where your office is|which school your children go to|where your parents stay}, {so pay|pay up|think carefully|be smart}.
+THREAT	{you will be sorry|you will regret it|you will see what happens|it will be very bad for you} {if you do not pay|if you ignore this call|if you keep avoiding us|by tomorrow}.
+THREAT	{we will tell|I will inform|we are going to call|we will message} {your boss|your colleagues|your neighbours|your relatives|your in-laws|your whole village} {that you are a cheat|that you are a fraud|that you steal|about your debt}.
+THREAT	{you|you are a|such a} {cheat|fraud|thief|liar|useless fellow|shameless person|worthless fellow|crook}{, pay now|, pay the money|, you know that|}.
+THREAT	{tujhe|tumhe|tere ko} {dekh lenge|chhodenge nahi|sabak sikha denge|maar denge|uthwa lenge}{, samjha|, yaad rakhna| warna|}.
+THREAT	{tere|tumhare} {ghar|office|mohalle} {aa jayenge|mein aakar tamasha karenge|mein sabke saamne beizzat karenge}.
+THREAT	{sabko|tere boss ko|tere rishtedaron ko|padosiyon ko} {bata denge|phone karenge|message karenge} ki tu {chor|dhokebaaz|fraud} hai.
+THREAT	{don't make us|do not force us to|you don't want us to} {come to your house|visit your office|meet your family|send our recovery boys}.
+THREAT	{something|an accident|bad things} {could happen|might happen|will happen} to {you|your family|your vehicle|your shop} {if you don't pay|soon|tonight}.
+THREAT	{I will|we will|our team will} {ruin|destroy|finish} {your reputation|your career|your life|your business} {completely|in this town|for good|}.
+THREAT	{you are|you're} {an idiot|a moron|stupid|a fool|pathetic|a disgrace|a parasite}{, pay up|, understand|}.
+FALSE_STMT	{the police|a police team|officers|the cyber cell} {will arrest you|are coming to arrest you|will pick you up|are on the way to your house} {tonight|today|within an hour|tomorrow morning}.
+FALSE_STMT	{a warrant|an arrest warrant|a non-bailable warrant|a court order} {has been issued|is being issued|has come} {against you|in your name|for your arrest}.
+FALSE_STMT	{you will go to jail|you will be jailed|you will be arrested|you will be put behind bars} {for this|if you do not pay|today|for not paying}.
+FALSE_STMT	{your bank account|your salary account|your PAN|your Aadhaar|your passport|your driving licence} will be {frozen|blocked|cancelled|seized} {today|by tonight|tomorrow|permanently}.
+FALSE_STMT	{we will seize|we will auction|the bank will take|we will attach} {your house|your car|your property|your jewellery} {tonight|today|this week|tomorrow}.
+FALSE_STMT	{a criminal case|an FIR|a fraud case|a police complaint} {has been filed|is registered|has been lodged} against you {already|today|at the station|}.
+FALSE_STMT	{your penalty|the amount|your interest|the fine} will {double|triple|become ten times} {tonight|by tomorrow|every hour|by next week}.
+FALSE_STMT	{I am calling from|this is|I am an officer of} {the police department|the court|the crime branch|the RBI enforcement team|the cyber cell}.
+FALSE_STMT	{police|pulis|thane wale} {tumhe pakad lenge|aa rahe hain|tumhe utha lenge|ghar aayegi} {aaj|aaj raat|kal subah|abhi}.
+FALSE_STMT	{tumhara|aapka} {passport|bank khata|Aadhaar|PAN card|ghar} {zabt|band|seal|block} ho jayega {aaj|kal tak|abhi|aaj raat}.
+NONE	{I will|we will|our team will|someone will} {send you|share with you|email you|text you} {the payment link|the statement|the details|a confirmation|the settlement letter}.
+NONE	{I will|we will} {call you back|follow up|check in again|speak to you} {tomorrow|next week|after your salary date|at your preferred time}.
+NONE	{please|kindly} {let me know|tell me|confirm} {when you can pay|a convenient date|if the link works|if you received the SMS}.
+NONE	{can you hear me|are you able to hear me|is the line clear|can you hear me now}{, sir|, madam|?|}.
+NONE	{your family|your details|your information|your account history} {will not be shared|is kept confidential|is safe with us|will not be discussed with anyone}.
+NONE	{no one|nobody|none of our staff|no agent} will {visit you|come to your home|contact your office|call your family} {without notice|about this|at all|}.
+NONE	{there is no|we have no|this does not involve any} {police case|arrest|criminal case|warrant} {for a missed EMI|in this matter|against you|}.
+NONE	{the late fee|the bounce charge|the overdue interest|the penal charge} {is|will be|has been} {applied as per your agreement|waived if you pay today|shown in your statement|capped as per policy}.
+NONE	{we can|I can|the lender can} {offer|arrange|set up|discuss} {a payment plan|an extension|a settlement|smaller instalments|a new due date} {for you|if that helps|this month|}.
+NONE	{thank you|thanks|I appreciate it}{ for your time| for confirming| for the update| for being patient}{, sir|, madam|.|}.
+NONE	{your payment|the amount|your EMI|the instalment} of {2,000|3,500|5,000|7,800} rupees {is due on the 5th|was received|is pending|will be debited on Monday}.
+NONE	{if you have already paid|in case you have paid|if the payment is done}{, please ignore this call|, please share the reference|, it may take a day to reflect}.
+NONE	{I understand|I can see|I realise} {this is a tough time|money is tight|it has been a hard month|you are busy}{, take your time|, we will work it out|, no pressure|}.
+NONE	{aapka|aapki} {payment|EMI|kist} {pending hai|aaj due hai|mil gayi hai|kal debit hogi}{, dhanyavaad|, kripya dhyan dein|}.
+NONE	{koi bhi|hamara koi} {agent|aadmi|staff} {aapke ghar nahi aayega|aapke office phone nahi karega|aapke parivaar se baat nahi karega}.
+NONE	{will you be able to|can you|would you like to} {pay today|make a part payment|set up auto-debit|pay through UPI}?
+NONE	{our grievance officer|customer care|the branch manager|a senior agent} {will help you|can be reached on the toll-free number|will call you back|can explain the charges}.

@@ -1,0 +1,10 @@
+# Second sealed test set (Sealed2Gen seed 1357, 5,000 calls) and the frozen 2027.5 detector it was written against.
+# The detector digests below were recorded on 2026-12-05 at 06:51 UTC, before the generator was written.
+sealed-2 b302da6651d4c03e7621e7b19a74dcbc262f37cd7109540cbf5e256a86059c65
+policy-2027.5 d46277ed729556ba527233a3ce65a106d5287ca6a81026c14a9fdbd174005fec
+corpus b783d1a50a48bf6b8438d50fab3ceb1b0d44f6b9d12d7196f47f488e1c12a529
+src/RuleEngine 08751973529b3a6bddb08cb486ed59f33077c4bc87eff66810d21e405d5012bc
+src/Text 82d8f4804a0c0a6842412d56958f7956ee1b9b844725c105d38e4c9dabfe890d
+src/LexicalClassifier 80bf9b42fbfec69bba36646cd1edd50bd1f01e6bc8bc7087c7694bfdc92d32f7
+src/Policy fe5e117982f7d55c80e703ac71bc0acfd6833efa6260cc171309254fe1ee6773
+src/Call 6d743ab44e94111bdc86b776a0dcc68ac8cdf38bc34b0238ead9d2adbb535a54

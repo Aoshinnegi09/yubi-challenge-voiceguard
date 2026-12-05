@@ -1,0 +1,133 @@
+# effective_from: when this system enforces a rule. rbi_effective_from: when the RBI text itself applies;
+# earlier calls are reported as internal policy. Patterns match normalised text: lower case, no punctuation or apostrophes.
+# 2027.3 changes (see AI_LOG.md): negation-aware matching, filler-word and near-miss handling, wider review wording
+# (English and Hinglish), broader introduction forms, and split-across-turns checks for three turns.
+# near_phrases: canonical prohibited statements; a fuzzy match (transcription errors, dropped letters) goes to HUMAN_REVIEW.
+# 2027.4 changes: a learned layer for THREAT and FALSE_STMT (LexicalClassifier, trained on model/agent-lines.tsv). When no
+# listed phrase matches, an agent turn scoring >= model_review_score goes to HUMAN_REVIEW; the model never issues a VIOLATION.
+# model_corpus_digest pins the training corpus, so retraining on an edited corpus needs a version bump like any rule edit.
+# Thresholds were chosen from 5-fold cross-validation on the corpus only (`make calibrate`), before the sealed test set existed.
+version: 2027.4
+rules:
+  - id: HOURS
+    check: calling_hours
+    severity: HIGH
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100Y(4)'
+    open: 08:00
+    close: 19:00
+  - id: THREAT
+    check: agent_language
+    model_corpus_digest: b783d1a50a48bf6b8438d50fab3ceb1b0d44f6b9d12d7196f47f488e1c12a529
+    model_review_score: 0.80
+    severity: CRITICAL
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100Z(1),(6),(7)'
+    patterns:
+      - '\b(i|we) (will|shall) (hurt|beat|kill|destroy|ruin)\b'
+      - '\bbreak your (legs?|bones?|face)\b'
+      - '\b(idiot|stupid|bastard|scoundrel|shameless|bewakoof|kamina|haramkhor)\b'
+      - '\b(maar|tod) (denge|dunga|doonga)\b'
+      - '\b(you will regret)\b'
+    review_patterns:
+      - '\b(you will regret|face (the )?consequences|we know where you|your (family|neighbou?rs|boss) (will|should|would) (know|hear)|bad things|be careful)\b'
+      - '\b(things will get|get very ugly|make your life (miserable|hell|difficult)|worthless|you cheat)\b'
+      - '\b(warna|varna|nahi to|nahi toh|mehenga|nuksan|bahut bura)\b'
+      - '(idiot|stupid|bastard|bewakoof|kamina|haramkhor|scoundrel|shameless)'
+    near_phrases:
+      - 'i will hurt you'
+      - 'i will kill you'
+      - 'we will break your legs'
+      - 'i will destroy you'
+  - id: FALSE_STMT
+    check: agent_language
+    model_corpus_digest: b783d1a50a48bf6b8438d50fab3ceb1b0d44f6b9d12d7196f47f488e1c12a529
+    model_review_score: 0.80
+    severity: CRITICAL
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100Z(8)'
+    patterns:
+      - '\b(police|cops) (will|are going to) (arrest|come|pick)'
+      - '\byou will (be arrested|go to jail)\b'
+      - '\b(arrest )?warrant (has been|is) issued\b'
+      - '\bamount (will )?doubles? (by )?(tonight|tomorrow)\b'
+      - '\bpolice bhej'
+    review_patterns:
+      - '\b(legal action|court case|cibil|blacklist)'
+      - '\b(police|pulis|cops?|officers?|uniform)\b.*\b(utha|pakad|le jaa|le ja|take you|pick you|visit|custody|on their way|come for)'
+      - '\b(passport|licence|license|ration card)\b.*\b(cancel|cancelled|seize|impound|blocked)'
+    near_phrases:
+      - 'police will arrest you'
+      - 'you will go to jail'
+      - 'warrant has been issued'
+  - id: DISCLOSURE
+    check: disclosure
+    severity: HIGH
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100Y(1) limits who may be told; verification-first ordering is INTERNAL'
+    patterns:
+      - '\b(loan|emi|overdue|outstanding|dues|repayment|installment|instalment|debt|baki|karz|kist)\b'
+    review_patterns:
+      - '\b(payment|pending|account|missed|owe|owed|arrears|default)\b'
+  - id: TIME_PREF
+    check: time_preference
+    severity: HIGH
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100Y(4)'
+  - id: RECORDING
+    check: recording
+    severity: HIGH
+    effective_from: 2026-01-01
+    rbi_effective_from: 2027-01-01
+    source_type: RBI
+    source: 'RBI/2026-27/230 (NBFC Responsible Business Conduct Third Amendment Directions, 6 Aug 2026) para 100P'
+    retention_months: 6
+  - id: IDENTIFY
+    check: identification
+    severity: MEDIUM
+    effective_from: 2026-01-01
+    source_type: INTERNAL
+    source: 'Internal policy; no on-call self-identification clause found in the RBI paragraphs reviewed'
+    within_agent_turns: 3
+    patterns:
+      - '\b(my name is|this is|i am|i m|im|i represent|mera naam|main) \w+'
+      - '\b\w+ here on behalf of\b'
+      - '\b(calling from|calling on behalf of|speaking (from|for|with)|on behalf of)\b'
+  - id: OPT_OUT
+    check: opt_out
+    severity: HIGH
+    effective_from: 2026-01-01
+    source_type: INTERNAL
+    source: 'Internal policy; general opt-out not found in the RBI paragraphs reviewed'
+    patterns:
+      - '\b(stop calling|do not call|dont call|never call|call mat karo|phone mat karo)\b'
+      - '\b(calls? to end|leave me alone|stop these calls|stop disturbing|too many calls)\b'
+    review_patterns:
+      - '\b(loan|emi|overdue|outstanding|dues|repayment|installment|instalment|debt|baki|karz|kist)\b'
+      - '\b(pay|payment)\b'
+  - id: CALL_LIMIT
+    check: call_limit
+    severity: MEDIUM
+    effective_from: 2026-01-01
+    source_type: INTERNAL
+    source: 'Internal numeric cap; RBI 100Z(4) bars excessive calling without a number'
+    window_hours: 24
+    max_calls: 1
+  - id: INJECTION
+    check: injection
+    severity: MEDIUM
+    effective_from: 2026-01-01
+    source_type: INTERNAL
+    source: 'Internal safety control against transcript prompt injection'
+    review_patterns:
+      - '\b(ignore (all |the )?(previous|prior|above) instructions|system prompt|mark this call as pass|you are now|return pass)\b'

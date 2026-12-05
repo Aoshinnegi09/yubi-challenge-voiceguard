@@ -1,0 +1,33 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  jdk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - run: make run
+  docker:
+    # The path an automated reviewer takes: nothing on the runner but Docker.
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: One command (docker build + docker run), must finish within 3 minutes
+        run: |
+          set -o pipefail
+          start=$(date +%s)
+          docker build -t voiceguard .
+          built=$(date +%s)
+          docker run --rm voiceguard | tee docker-run.txt
+          end=$(date +%s)
+          {
+            echo "### One-command Docker run"
+            echo "build $((built - start)) s, run $((end - built)) s, total $((end - start)) s (limit 180 s)"
+            echo '```'
+            grep -E 'passed, |audit log OK|end-to-end run finished' docker-run.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          [ $((end - start)) -le 180 ] || { echo "over the 3 minute limit"; exit 1; }
+      - name: Service mode smoke test (health, submit, duplicate, verdict, page)
+        run: bash scripts/docker-check.sh
